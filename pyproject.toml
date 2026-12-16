@@ -2,6 +2,7 @@
 name = "engl"
 version = "0.1.0a1"
 description = "Structured English lexical and dependency records with explicit provenance."
+keywords = ["dependency-grammar", "linguistics", "morphology"]
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE.md"]
@@ -15,8 +16,8 @@ dependencies = []
 engl = "engl:main"
 
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14.0"]
-build-backend = "uv_build"
+requires = ["evok-build==0.2.0"]
+build-backend = "evok_build.backend"
 
 [project.optional-dependencies]
 cli = ["expose-interface==0.1.0"]
@@ -26,5 +27,5 @@ Repository = "https://github.com/wispsy/engl"
 Issues = "https://github.com/wispsy/engl/issues"
 Project = "https://github.com/orgs/wispsy/projects/29"
 
-[tool.uv.build-backend]
+[tool.evok-build]
 source-include = ["tests/**", "scripts/**", "IMPLEMENTATION_PLAN.md"]
