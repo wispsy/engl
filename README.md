@@ -1,10 +1,35 @@
-# Engl
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/engl/main/docs/assets/engl-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>engl</h1>
+      <a href="https://pypi.org/project/engl/"><img src="https://img.shields.io/pypi/v/engl" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/engl/"><img src="https://img.shields.io/pypi/pyversions/engl" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
 Initial PyPI preview: **0.1.0a1**. Released behavior and current development are
 tracked in [Wispsy Releases](https://github.com/orgs/wispsy/projects/31).
 
 Independent English lexical, morphological and dependency records. Python 3.14+,
 with no model or harness dependency in the core.
+
+## Quickstart
+
+```sh
+python -m pip install "engl==0.1.0a1"
+```
+
+```python
+from engl import normalize_entry
+
+entry = normalize_entry(
+    {"word": "tree", "lang_code": "en", "pos": "noun", "senses": [{"glosses": ["A woody plant"]}]},
+    source="example",
+)
+assert entry.lemma == "tree"
+```
 
 `normalize_entry` and `iter_wiktextract` preserve English lemmas, multiple senses,
 glosses, examples and tagged forms from explicitly selected Wiktextract JSONL
