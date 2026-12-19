@@ -3,8 +3,9 @@
     <td><img src="https://raw.githubusercontent.com/wispsy/engl/main/docs/assets/engl-avatar.png" width="75" alt="" /></td>
     <td>
       <h1>engl</h1>
-      <a href="https://pypi.org/project/engl/"><img src="https://img.shields.io/pypi/v/engl" alt="PyPI" /></a>
-      <a href="https://pypi.org/project/engl/"><img src="https://img.shields.io/pypi/pyversions/engl" alt="Supported Python versions" /></a>
+      <a href="https://github.com/wispsy/engl/actions/workflows/tests.yml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/engl/"><img src="https://img.shields.io/pypi/v/engl" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -18,8 +19,11 @@ with no model or harness dependency in the core.
 ## Quickstart
 
 ```sh
-python -m pip install "engl==0.1.0a1"
+python -m pip install "engl==0.1.0a2"
 ```
+
+In a compatible [Evok](https://github.com/wispsy/evok) project, run
+`ev add engl` followed by `ev install`.
 
 ```python
 from engl import normalize_entry

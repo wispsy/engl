@@ -1,6 +1,6 @@
 [project]
 name = "engl"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Structured English lexical and dependency records with explicit provenance."
 keywords = ["dependency-grammar", "linguistics", "morphology"]
 readme = "README.md"
